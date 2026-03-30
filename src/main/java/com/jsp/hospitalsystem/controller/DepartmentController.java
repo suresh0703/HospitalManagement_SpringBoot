@@ -37,7 +37,7 @@ public class DepartmentController {
 	}
 	
 	@GetMapping("/{departmentId}")
-	public ResponseEntity<ResponseStructure<Department>> getDepartment(@PathVariable Integer departmentId){
+	public ResponseEntity<ResponseStructure<Department>> department(@PathVariable Integer departmentId){
 		return departmentService.getDepartment(departmentId);
 	}
 	
